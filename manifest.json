@@ -1,0 +1,22 @@
+{
+  "name": "KPK Glass",
+  "short_name": "KPK Glass",
+  "description": "Designing elegance, shaping transparency. Premium LED mirrors, frosting, stained, texture and cutwork glass in Islamabad, Pakistan.",
+  "start_url": "index.html",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0b0d0e",
+  "theme_color": "#0b0d0e",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

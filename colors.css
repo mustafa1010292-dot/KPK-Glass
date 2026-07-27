@@ -1,0 +1,46 @@
+/* =========================================================
+   KPK GLASS — COLOR TOKENS
+   Palette drawn from the brand mark: a charcoal glass pane
+   set between brushed-silver and warm-gold lettering.
+   ========================================================= */
+
+:root{
+  /* Core surfaces */
+  --bg:              #0b0d0e;   /* deep charcoal-black, matches logo backdrop */
+  --bg-alt:          #121516;   /* slightly lifted panel bg */
+  --bg-elevated:     #191d1f;
+
+  /* Glass pane family (the literal "glass" in KPK Glass) */
+  --glass-teal:      #3c6367;
+  --glass-teal-light:#6fa1a4;
+  --glass-fill:      rgba(255,255,255,0.045);
+  --glass-fill-hi:   rgba(255,255,255,0.08);
+  --glass-border:    rgba(255,255,255,0.10);
+  --glass-border-hi: rgba(212,177,106,0.35);
+
+  /* Metals */
+  --silver:          #cfd4d6;
+  --silver-dim:      #9aa1a3;
+  --gold:            #c9a24b;
+  --gold-light:      #e6c878;
+  --gold-dim:        #8a7239;
+
+  /* Text */
+  --text:            #eef1f1;
+  --text-muted:      #a7afb1;
+  --text-faint:      #6c7476;
+
+  /* Feedback */
+  --success:         #6fae86;
+  --error:           #c96b5e;
+
+  /* Gradients */
+  --grad-gold:       linear-gradient(135deg, #e6c878 0%, #c9a24b 45%, #8a7239 100%);
+  --grad-glass:      linear-gradient(160deg, rgba(111,161,164,0.35) 0%, rgba(60,99,103,0.12) 60%, rgba(11,13,14,0) 100%);
+  --grad-hero-veil:  linear-gradient(180deg, rgba(11,13,14,0.15) 0%, rgba(11,13,14,0.55) 55%, rgba(11,13,14,0.95) 100%);
+
+  /* Shadows */
+  --shadow-soft:     0 10px 30px rgba(0,0,0,0.35);
+  --shadow-deep:     0 25px 60px rgba(0,0,0,0.55);
+  --shadow-gold-glow:0 0 40px rgba(201,162,75,0.18);
+}
